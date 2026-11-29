@@ -37,3 +37,28 @@ test('the README table is rewritten between its markers, nothing else', async ()
 	assert.match(t, /\| t \| 1 \| 1 \/ 2 \(50 %\) \| 75 % \| 1 \| - \| - \|/);
 	assert.equal(remplacerResultats('a\n<!-- results:start -->\nold\n<!-- results:end -->\nb', 'new'), 'a\n<!-- results:start -->\nnew\n<!-- results:end -->\nb');
 });
+
+test('a partial replay names the arms it kept, their day and the Chrome that printed for them', async () => {
+	const { gardesDe, tableauMarkdown } = await import('../src/resume.mjs');
+	const avant = { jour: '2026-10-21', banc: { chrome: 'Chromium 155' } };
+	assert.equal(gardesDe(avant, []), undefined);
+	const gardes = gardesDe(avant, ['camelot', 'docling']);
+	assert.deepEqual(gardes, { jour: '2026-10-21', chrome: 'Chromium 155', outils: ['camelot', 'docling'] });
+	const t = tableauMarkdown({ jour: '2026-11-29', versions: {}, banc: { chrome: 'Chromium 156', plateforme: 'p' }, gardes, resume: {} });
+	assert.match(t, /^Replay of 2026-11-29, Chromium 156, p\. Not read again, kept from the replay of 2026-10-21 \(Chromium 155\): camelot, docling\.$/m);
+});
+
+test('an arm kept twice stays dated from its own reading, and two origins are refused', async () => {
+	const { gardesDe } = await import('../src/resume.mjs');
+	const avant = { jour: '2026-11-29', banc: { chrome: 'Chromium 156' }, gardes: { jour: '2026-10-21', chrome: 'Chromium 155', outils: ['camelot', 'docling'] } };
+	assert.deepEqual(gardesDe(avant, ['docling']), { jour: '2026-10-21', chrome: 'Chromium 155', outils: ['docling'] });
+	assert.throws(() => gardesDe(avant, ['docling', 'truecopy']), /two replays/);
+});
+
+test('a kept arm is dated from the replay that read it, a read one from today', async () => {
+	const { jourDeLecture } = await import('../src/resume.mjs');
+	const rejeu = { jour: '2026-11-29', gardes: { jour: '2026-10-21', outils: ['camelot'] } };
+	assert.equal(jourDeLecture(rejeu, 'camelot'), '2026-10-21');
+	assert.equal(jourDeLecture(rejeu, 'truecopy'), '2026-11-29');
+	assert.equal(jourDeLecture({ jour: '2026-10-21' }, 'camelot'), '2026-10-21');
+});

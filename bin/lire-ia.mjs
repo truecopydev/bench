@@ -28,7 +28,7 @@ import { MODELES, Panne, SCHEMA, brasDe, consigne, consigneJointe, echantillon, 
 import { imprimerParLots, ouvrirImprimante } from '../src/imprimer.mjs';
 import { noter } from '../src/juge.mjs';
 import { poppler } from '../src/poppler.mjs';
-import { resumer } from '../src/resume.mjs';
+import { jourDeLecture, resumer } from '../src/resume.mjs';
 import { lecturesGardees } from '../src/temoins.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -176,7 +176,7 @@ function juger(ids) {
 		verdicts[id] = Object.fromEntries(bras.filter((b) => lectures[b].has(id)).map((b) => [b, verdict(verite, lectures[b].get(id))]));
 	}
 	const versions = {};
-	for (const b of Object.keys(rejeu.versions)) versions[b] = { version: rejeu.versions[b], readOn: rejeu.jour };
+	for (const b of Object.keys(rejeu.versions)) versions[b] = { version: rejeu.versions[b], readOn: jourDeLecture(rejeu, b) };
 	for (const b of ia) {
 		const p = provenance(communs.map((id) => lectures[b].get(id)));
 		versions[b] = { version: p.models.join(', '), readOn: p.days.join(', ') };

@@ -12,11 +12,12 @@ it, no person typed it.
 ## Results
 
 <!-- results:start -->
-Replay of 2026-10-21, Chromium 155.0.8059.79 built on Debian GNU/Linux 12 (bookworm), linux x64.
+Replay of 2026-11-29, Chromium 156.0.8078.114 built on Debian GNU/Linux 12 (bookworm), linux x64. Not read again, kept from the replay of 2026-10-21 (Chromium 155.0.8059.79 built on Debian GNU/Linux 12 (bookworm)): pdfplumber, camelot, docling.
 
 | reader | version | tables right | rows right | nothing read | given reliable | wrong among reliable |
 | --- | --- | --- | --- | --- | --- | --- |
-| truecopy | 2.0.14 | 646 / 1514 (42.7 %) | 80.3 % | 0 | 482 | 38.8 % |
+| truecopy | 2.0.28 | 646 / 1514 (42.7 %) | 80.3 % | 0 | 482 | 38.8 % |
+| truecopy-options | 2.0.28, numberEdges + measuredSpaces + pairedParentheses + figureEdges | 1011 / 1514 (66.8 %) | 92.9 % | 0 | 411 | 20.9 % |
 | pdftotext | pdftotext version 22.12.0 | 812 / 1514 (53.6 %) | 85.1 % | 0 | - | - |
 | pdfplumber | 0.11.4 | 234 / 1514 (15.5 %) | 55.6 % | 0 | - | - |
 | camelot | 0.11.0 | 710 / 1514 (46.9 %) | 81.8 % | 3 | - | - |
@@ -54,9 +55,10 @@ The 300 pieces of the sample, every reader judged on the same ones.
 | claude-sonnet | claude-sonnet-5-5 | 2026-11-27, 2026-11-28 | 292 / 300 (97.3 %) | 99.7 % | 0 | - | - |
 | gpt-6.2-sol | gpt-6.2-sol | 2026-11-28 | 291 / 300 (97 %) | 99.8 % | 0 | - | - |
 | claude-haiku | claude-haiku-5-5 | 2026-11-27, 2026-11-28 | 290 / 300 (96.7 %) | 99.7 % | 0 | - | - |
-| pdftotext | pdftotext version 22.12.0 | 2026-10-21 | 159 / 300 (53 %) | 84 % | 0 | - | - |
+| truecopy-options | 2.0.28, numberEdges + measuredSpaces + pairedParentheses + figureEdges | 2026-11-29 | 204 / 300 (68 %) | 93.8 % | 0 | 83 | 20.5 % |
+| pdftotext | pdftotext version 22.12.0 | 2026-11-29 | 159 / 300 (53 %) | 84 % | 0 | - | - |
 | camelot | 0.11.0 | 2026-10-21 | 137 / 300 (45.7 %) | 80 % | 0 | - | - |
-| truecopy | 2.0.14 | 2026-10-21 | 126 / 300 (42 %) | 78.3 % | 0 | 95 | 37.9 % |
+| truecopy | 2.0.28 | 2026-11-29 | 126 / 300 (42 %) | 78.3 % | 0 | 95 | 37.9 % |
 | docling | 2.140.0 | 2026-10-21 | 68 / 300 (22.7 %) | 45 % | 125 | - | - |
 | pdfplumber | 0.11.4 | 2026-10-21 | 39 / 300 (13 %) | 51 % | 0 | - | - |
 <!-- ai:end -->
@@ -136,7 +138,10 @@ npm run rejouer -- --chrome "$(command -v chromium)" --python .venv/bin/python -
 The replay prints each table to PDF with one headless Chromium (A4 landscape,
 the report's styles), reads each PDF with every reader, and scores every
 reading with `src/juge.mjs`. Settings are fixed in the code and never tuned per
-document. Truecopy runs `readTable` with its default options. `pdftotext -layout`
+document. Truecopy runs `readTable` with its default options, and a second time
+as `truecopy-options` with the four cuts it keeps behind an option
+(`numberEdges`, `measuredSpaces`, `pairedParentheses`, `figureEdges`), all on
+for every table. `pdftotext -layout`
 comes from poppler, resolved by its banner, with a row per line and cells split
 on two spaces or more. Pdfplumber uses the text strategy both ways and camelot
 the stream flavor. Docling runs without OCR, with its table-structure model in
@@ -145,6 +150,9 @@ accurate mode, and gives each table as its header row then its body rows.
 `npm run rejouer -- --outils truecopy,pdftotext --limite 50` replays a part.
 When the judge changes, `npm run rejouer -- --juger` scores again what
 `lectures/` holds, without printing or reading.
+`npm run rejouer -- --relire truecopy,truecopy-options,pdftotext` prints again
+and reads these readers again. The others stay as the replay before read them,
+and the results say which, from what day and under which Chromium.
 
 The AI readers need the Claude Code CLI signed in to an account, and the Codex
 CLI for a model named `gpt-...`. Each reading is a paid model call:
