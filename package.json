@@ -18,6 +18,6 @@
 	},
 	"dependencies": {
 		"pdfjs-dist": "6.3.289",
-		"truecopy": "2.0.14"
+		"truecopy": "2.0.28"
 	}
 }

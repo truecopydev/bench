@@ -25,9 +25,9 @@ export function resumer(verdicts, outils) {
 const pct = (n, d) => (d ? Math.round((1000 * n) / d) / 10 : null);
 
 /** The results table of the README, as Markdown, from one replay. */
-export function tableauMarkdown({ jour, versions, banc, resume }) {
+export function tableauMarkdown({ jour, versions, banc, gardes, resume }) {
 	const lignes = [
-		`Replay of ${jour}, ${banc.chrome ?? 'Chromium'}, ${banc.plateforme}.`,
+		`Replay of ${jour}, ${banc.chrome ?? 'Chromium'}, ${banc.plateforme}.${phraseGardes(gardes)}`,
 		'',
 		'| reader | version | tables right | rows right | nothing read | given reliable | wrong among reliable |',
 		'| --- | --- | --- | --- | --- | --- | --- |'
@@ -38,6 +38,24 @@ export function tableauMarkdown({ jour, versions, banc, resume }) {
 	}
 	return lignes.join('\n');
 }
+
+/**
+ * What a partial replay keeps from the one before: the arms it did not read
+ * again, the day they were read and the Chrome that printed what they read.
+ * An arm already kept by the replay before stays dated from its own reading.
+ */
+export function gardesDe(avant, outils) {
+	if (!outils.length) return undefined;
+	const deja = avant.gardes?.outils ?? [];
+	const anciens = outils.filter((outil) => deja.includes(outil));
+	if (anciens.length && anciens.length !== outils.length) throw new Error(`kept arms come from two replays: read ${outils.join(', ')} again together`);
+	return anciens.length ? { ...avant.gardes, outils } : { jour: avant.jour, chrome: avant.banc.chrome ?? null, outils };
+}
+
+/** The day an arm of a replay was really read: the day of the replay, or the day of the one it was kept from. */
+export const jourDeLecture = (rejeu, outil) => (rejeu.gardes?.outils.includes(outil) ? rejeu.gardes.jour : rejeu.jour);
+
+const phraseGardes = (gardes) => (gardes ? ` Not read again, kept from the replay of ${gardes.jour} (${gardes.chrome ?? 'Chromium'}): ${gardes.outils.join(', ')}.` : '');
 
 /** Replace the results section of a README with a new table. */
 export function remplacerResultats(readme, tableau) {
