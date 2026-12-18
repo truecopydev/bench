@@ -1,0 +1,1107 @@
+[
+	{
+		"n": 1,
+		"id": "esef-549300NK4AB8OUEX1F54-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Revenues",
+				"ecrit": "1 500",
+				"v": "1 500"
+			},
+			{
+				"libelle": "Other income",
+				"ecrit": "1 125",
+				"v": "1 125"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-549300NK4AB8OUEX1F54-2024-12-31-4.pdf:\n{\"Revenues\": \"1 500\", \"Other income\": \"1 125\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 2,
+		"id": "esef-969500P2Q1B47H4MCJ34-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Capitaux propres - part du Groupe",
+				"ecrit": "2 156 640",
+				"v": "2 156 640"
+			},
+			{
+				"libelle": "Total des capitaux propres",
+				"ecrit": "2 223 681",
+				"v": "2 223 681"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-969500P2Q1B47H4MCJ34-2024-12-31-4.pdf and it gave me: Capitaux propres - part du Groupe = 2 156 640; Total des capitaux propres = 2 223 681. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 3,
+		"id": "esef-9695002Y8420ZB8HJE29-2024-12-31-5",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Besoin en fonds de roulement",
+				"ecrit": "39 652",
+				"v": "39 652"
+			},
+			{
+				"libelle": "Besoin en fonds de roulement net de garantie",
+				"ecrit": "39 162",
+				"v": "39 162"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-9695002Y8420ZB8HJE29-2024-12-31-5.pdf:\nBesoin en fonds de roulement ..... 39 652\nBesoin en fonds de roulement net de garantie ..... 39 162\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 4,
+		"id": "esef-969500KE938Z79ZH1N44-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Participations dans des entreprises associées",
+				"ecrit": "10 587",
+				"v": "10 587"
+			},
+			{
+				"libelle": "Autres actifs financiers non courants",
+				"ecrit": "41 430",
+				"v": "41 430"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-969500KE938Z79ZH1N44-2025-12-31-4.pdf: Participations dans des entreprises associées: 10 587, and Autres actifs financiers non courants: 41 430."
+	},
+	{
+		"n": 5,
+		"id": "esef-213800413RZM6IS8GM09-2025-12-31-1",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Bénéfice opérationnel",
+				"ecrit": "61.712",
+				"v": "61.712"
+			},
+			{
+				"libelle": "Créances commerciales et autres",
+				"ecrit": "5.929",
+				"v": "5.929"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-213800413RZM6IS8GM09-2025-12-31-1.pdf. A PDF-to-text tool gave me \"Bénéfice opérationnel\" at 61.712 and \"Créances commerciales et autres\" at 5.929. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 6,
+		"id": "esef-969500UIC89GT3UL7L24-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Dettes soumises à des conditions particulières",
+				"ecrit": "287",
+				"v": "287"
+			},
+			{
+				"libelle": "Passifs financiers non courants portant intérêts",
+				"ecrit": "3 788",
+				"v": "3 888"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-969500UIC89GT3UL7L24-2025-12-31-4.pdf:\n{\"Dettes soumises à des conditions particulières\": \"287\", \"Passifs financiers non courants portant intérêts\": \"3 888\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 7,
+		"id": "esef-9695003QNWHLC60H9E89-2022-03-31-3",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Goodwill",
+				"ecrit": "42 210",
+				"v": "42 210"
+			},
+			{
+				"libelle": "Immobilisations incorporelles",
+				"ecrit": "7 975",
+				"v": "7 875"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-9695003QNWHLC60H9E89-2022-03-31-3.pdf and it gave me: Goodwill = 42 210; Immobilisations incorporelles = 7 875. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 8,
+		"id": "esef-52990071WX2UW1WNHC16-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Deferred tax liabilities",
+				"ecrit": "116,708",
+				"v": "116,708"
+			},
+			{
+				"libelle": "Interest-bearing liabilities",
+				"ecrit": "57,124",
+				"v": "58,124"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-52990071WX2UW1WNHC16-2025-12-31-5.pdf:\nDeferred tax liabilities ..... 116,708\nInterest-bearing liabilities ..... 58,124\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 9,
+		"id": "esef-8156009F95C37526C483-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Utile (perdita) dell'esercizio",
+				"ecrit": "17.754",
+				"v": "17.754"
+			},
+			{
+				"libelle": "Oneri finanziari",
+				"ecrit": "6.916",
+				"v": "6.816"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-8156009F95C37526C483-2025-12-31-3.pdf: Utile (perdita) dell'esercizio: 17.754, and Oneri finanziari: 6.816."
+	},
+	{
+		"n": 10,
+		"id": "esef-96950025N07LTJYFSN57-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Capitaux propres du groupe",
+				"ecrit": "2 213 003",
+				"v": "2 213 003"
+			},
+			{
+				"libelle": "Primes d'émission, de fusion et d'apport",
+				"ecrit": "723 517",
+				"v": "733 517"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-96950025N07LTJYFSN57-2025-12-31-5.pdf. A PDF-to-text tool gave me \"Capitaux propres du groupe\" at 2 213 003 and \"Primes d'émission, de fusion et d'apport\" at 733 517. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 11,
+		"id": "esef-7245009QH646WM76PR25-2025-12-31-2",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Intangible assets",
+				"ecrit": "14,082",
+				"v": "14,082"
+			},
+			{
+				"libelle": "Property, plant and equipment",
+				"ecrit": "24,045",
+				"v": "24,045"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-7245009QH646WM76PR25-2025-12-31-2.pdf:\n{\"Intangible assets\": \"14,082\", \"Property, plant and equipment\": \"24,045\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 12,
+		"id": "esef-5493008T4YG3AQUI7P67-2024-12-31-5",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Inmovilizado material",
+				"ecrit": "12.451.225",
+				"v": "12.451.225"
+			},
+			{
+				"libelle": "Inmovilizado intangible",
+				"ecrit": "22.916.028",
+				"v": "22.916.028"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-5493008T4YG3AQUI7P67-2024-12-31-5.pdf and it gave me: Inmovilizado material = 12.451.225; Inmovilizado intangible = 22.916.028. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 13,
+		"id": "esef-959800L8KD863DP30X04-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Property, plant and equipment",
+				"ecrit": "4,259,670",
+				"v": "4,259,670"
+			},
+			{
+				"libelle": "Investment property",
+				"ecrit": "10,865,480",
+				"v": "10,865,480"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-959800L8KD863DP30X04-2024-12-31-3.pdf:\nProperty, plant and equipment ..... 4,259,670\nInvestment property ..... 10,865,480\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 14,
+		"id": "esef-529900YXT3CDTZGS0R43-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Cost of sales",
+				"ecrit": "(27,680)",
+				"v": "(27,680)"
+			},
+			{
+				"libelle": "Gross profit",
+				"ecrit": "8,989",
+				"v": "8,989"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-529900YXT3CDTZGS0R43-2025-12-31-3.pdf: Cost of sales: (27,680), and Gross profit: 8,989."
+	},
+	{
+		"n": 15,
+		"id": "esef-9695009DV2698O4ZBU71-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Autres produits des activités ordinaires",
+				"ecrit": "25 870",
+				"v": "25 870"
+			},
+			{
+				"libelle": "Autres produits opérationnels courants",
+				"ecrit": "7 960",
+				"v": "7 960"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-9695009DV2698O4ZBU71-2025-12-31-3.pdf. A PDF-to-text tool gave me \"Autres produits des activités ordinaires\" at 25 870 and \"Autres produits opérationnels courants\" at 7 960. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 16,
+		"id": "esef-549300LUH78PG2MP6N64-2025-12-31-2",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Charges et produits sans incidence sur la trésorerie",
+				"ecrit": "368",
+				"v": "368"
+			},
+			{
+				"libelle": "Variation nette des actifs financiers courants",
+				"ecrit": "270",
+				"v": "280"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-549300LUH78PG2MP6N64-2025-12-31-2.pdf:\n{\"Charges et produits sans incidence sur la trésorerie\": \"368\", \"Variation nette des actifs financiers courants\": \"280\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 17,
+		"id": "esef-96950047J5JOCUPMHI30-2023-12-31-5",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Immeubles de placement",
+				"ecrit": "235 530",
+				"v": "235 530"
+			},
+			{
+				"libelle": "Actifs non courants",
+				"ecrit": "236 441",
+				"v": "246 441"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-96950047J5JOCUPMHI30-2023-12-31-5.pdf and it gave me: Immeubles de placement = 235 530; Actifs non courants = 246 441. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 18,
+		"id": "esef-969500ZR92SQCU9TST26-2026-03-31-3",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Résultat net des activités poursuivies",
+				"ecrit": "91 239",
+				"v": "91 239"
+			},
+			{
+				"libelle": "Résultat net des activités abandonnées",
+				"ecrit": "2 081",
+				"v": "2 181"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-969500ZR92SQCU9TST26-2026-03-31-3.pdf:\nRésultat net des activités poursuivies ..... 91 239\nRésultat net des activités abandonnées ..... 2 181\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 19,
+		"id": "esef-984500ETP929D4755B29-2025-12-31-1",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Shares issued",
+				"ecrit": "3,826,980",
+				"v": "3,826,980"
+			},
+			{
+				"libelle": "Transfers to legal reserve",
+				"ecrit": "167,220",
+				"v": "177,220"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-984500ETP929D4755B29-2025-12-31-1.pdf: Shares issued: 3,826,980, and Transfers to legal reserve: 177,220."
+	},
+	{
+		"n": 20,
+		"id": "esef-894500N222D2O9WACX12-2023-12-31-2",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Proceeds fr",
+				"ecrit": "170 424",
+				"v": "170 424"
+			},
+			{
+				"libelle": "Net change in c",
+				"ecrit": "8 731 299",
+				"v": "8 831 299"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-894500N222D2O9WACX12-2023-12-31-2.pdf. A PDF-to-text tool gave me \"Proceeds fr\" at 170 424 and \"Net change in c\" at 8 831 299. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 21,
+		"id": "esef-969500UU4O58BR802Y55-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Capital social",
+				"ecrit": "18 615",
+				"v": "18 615"
+			},
+			{
+				"libelle": "Réserves consolidées",
+				"ecrit": "934 762",
+				"v": "934 762"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-969500UU4O58BR802Y55-2025-12-31-4.pdf:\n{\"Capital social\": \"18 615\", \"Réserves consolidées\": \"934 762\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 22,
+		"id": "esef-9695002XQWX9TKCOZT86-2023-12-31-5",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Réserves groupe",
+				"ecrit": "282 521",
+				"v": "282 521"
+			},
+			{
+				"libelle": "Résultat Groupe",
+				"ecrit": "13 624",
+				"v": "13 624"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-9695002XQWX9TKCOZT86-2023-12-31-5.pdf and it gave me: Réserves groupe = 282 521; Résultat Groupe = 13 624. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 23,
+		"id": "esef-549300TM914CSF6KI389-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Pre-tax result",
+				"ecrit": "227,698",
+				"v": "227,698"
+			},
+			{
+				"libelle": "Net result",
+				"ecrit": "218,523",
+				"v": "218,523"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-549300TM914CSF6KI389-2025-12-31-4.pdf:\nPre-tax result ..... 227,698\nNet result ..... 218,523\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 24,
+		"id": "esef-96950022J37K8UHSJH76-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Résultat net (B)",
+				"ecrit": "58 853",
+				"v": "58 853"
+			},
+			{
+				"libelle": "Part du Groupe",
+				"ecrit": "59 012",
+				"v": "59 012"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-96950022J37K8UHSJH76-2025-12-31-5.pdf: Résultat net (B): 58 853, and Part du Groupe: 59 012."
+	},
+	{
+		"n": 25,
+		"id": "esef-96950077L0TN7BAROX36-2024-12-31-2",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "annulation",
+				"ecrit": "714",
+				"v": "714"
+			},
+			{
+				"libelle": "comptabilisés",
+				"ecrit": "443",
+				"v": "443"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-96950077L0TN7BAROX36-2024-12-31-2.pdf. A PDF-to-text tool gave me \"annulation\" at 714 and \"comptabilisés\" at 443. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 26,
+		"id": "esef-391200C8XW0F6K1ROJ82-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Share capital",
+				"ecrit": "9,681,341",
+				"v": "9,681,341"
+			},
+			{
+				"libelle": "Revaluation reserve",
+				"ecrit": "11,516,823",
+				"v": "12,516,823"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-391200C8XW0F6K1ROJ82-2024-12-31-3.pdf:\n{\"Share capital\": \"9,681,341\", \"Revaluation reserve\": \"12,516,823\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 27,
+		"id": "esef-485100T71HGPIVIIF136-2024-12-31-2",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Profit for the year",
+				"ecrit": "4,342,547",
+				"v": "4,342,547"
+			},
+			{
+				"libelle": "Increase in share",
+				"ecrit": "1,892,355",
+				"v": "1,992,355"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-485100T71HGPIVIIF136-2024-12-31-2.pdf and it gave me: Profit for the year = 4,342,547; Increase in share = 1,992,355. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 28,
+		"id": "esef-9695008K5N8MKIT4XJ91-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Intérêts et produits assimilés",
+				"ecrit": "4 533 197",
+				"v": "4 533 197"
+			},
+			{
+				"libelle": "Autres intérêts et produits assimilés",
+				"ecrit": "1 315 751",
+				"v": "1 415 751"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-9695008K5N8MKIT4XJ91-2025-12-31-3.pdf:\nIntérêts et produits assimilés ..... 4 533 197\nAutres intérêts et produits assimilés ..... 1 415 751\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 29,
+		"id": "esef-2138004KW8BV57III342-2024-12-31-5",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Résultat net de la période (a)",
+				"ecrit": "1 669",
+				"v": "1 669"
+			},
+			{
+				"libelle": "Total des autres éléments du résultat global (b)",
+				"ecrit": "566",
+				"v": "576"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-2138004KW8BV57III342-2024-12-31-5.pdf: Résultat net de la période (a): 1 669, and Total des autres éléments du résultat global (b): 576."
+	},
+	{
+		"n": 30,
+		"id": "esef-5493001EZOOA66PTBR68-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Total capitaux propres",
+				"ecrit": "799",
+				"v": "799"
+			},
+			{
+				"libelle": "Provisions pour retraites et assimilées",
+				"ecrit": "597",
+				"v": "587"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-5493001EZOOA66PTBR68-2025-12-31-3.pdf. A PDF-to-text tool gave me \"Total capitaux propres\" at 799 and \"Provisions pour retraites et assimilées\" at 587. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 31,
+		"id": "esef-549300APU14LQKTYCH34-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Investments",
+				"ecrit": "867",
+				"v": "867"
+			},
+			{
+				"libelle": "Inventory",
+				"ecrit": "495",
+				"v": "495"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-549300APU14LQKTYCH34-2024-12-31-3.pdf:\n{\"Investments\": \"867\", \"Inventory\": \"495\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 32,
+		"id": "esef-549300B8P6MUJ1YWTS08-2026-12-31-4",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Goodwill",
+				"ecrit": "8 670",
+				"v": "8 670"
+			},
+			{
+				"libelle": "Autres immobilisations incorporelles",
+				"ecrit": "1 459",
+				"v": "1 459"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-549300B8P6MUJ1YWTS08-2026-12-31-4.pdf and it gave me: Goodwill = 8 670; Autres immobilisations incorporelles = 1 459. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 33,
+		"id": "esef-969500GFIL2Z81YKUM35-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Comptes de négociation et de règlement",
+				"ecrit": "19 687",
+				"v": "19 687"
+			},
+			{
+				"libelle": "Dettes envers les établissements de crédit",
+				"ecrit": "50 106",
+				"v": "50 106"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-969500GFIL2Z81YKUM35-2025-12-31-5.pdf:\nComptes de négociation et de règlement ..... 19 687\nDettes envers les établissements de crédit ..... 50 106\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 34,
+		"id": "esef-969500SJCEYK6O6RXV95-2022-12-31-5",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Variation de la juste valeur des instruments financiers",
+				"ecrit": "139",
+				"v": "139"
+			},
+			{
+				"libelle": "Réserves de conversion",
+				"ecrit": "1 170",
+				"v": "1 170"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-969500SJCEYK6O6RXV95-2022-12-31-5.pdf: Variation de la juste valeur des instruments financiers: 139, and Réserves de conversion: 1 170."
+	},
+	{
+		"n": 35,
+		"id": "esef-969500RTYSRSTZAJCG72-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Emprunts et dettes financières non courants",
+				"ecrit": "71 040",
+				"v": "71 040"
+			},
+			{
+				"libelle": "Instruments financiers dérivés non courants",
+				"ecrit": "599",
+				"v": "599"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-969500RTYSRSTZAJCG72-2024-12-31-4.pdf. A PDF-to-text tool gave me \"Emprunts et dettes financières non courants\" at 71 040 and \"Instruments financiers dérivés non courants\" at 599. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 36,
+		"id": "esef-9695005MSX1OYEMGDF46-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "relations avec les actionnaires",
+				"ecrit": "318",
+				"v": "318"
+			},
+			{
+				"libelle": "Gains et pertes comptabilisés",
+				"ecrit": "253",
+				"v": "263"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-9695005MSX1OYEMGDF46-2025-12-31-3.pdf:\n{\"relations avec les actionnaires\": \"318\", \"Gains et pertes comptabilisés\": \"263\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 37,
+		"id": "esef-213800ZQHNATYCTNN592-2024-10-31-1",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Other operating income",
+				"ecrit": "206,866",
+				"v": "206,866"
+			},
+			{
+				"libelle": "Operating costs",
+				"ecrit": "(2,148,174)",
+				"v": "(2,248,174)"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-213800ZQHNATYCTNN592-2024-10-31-1.pdf and it gave me: Other operating income = 206,866; Operating costs = (2,248,174). Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 38,
+		"id": "esef-969500XXRPGD7HCAFA90-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Résultat net par action",
+				"ecrit": "4,750",
+				"v": "4,750"
+			},
+			{
+				"libelle": "Résultat net dilué par action",
+				"ecrit": "4,705",
+				"v": "4,805"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-969500XXRPGD7HCAFA90-2025-12-31-4.pdf:\nRésultat net par action ..... 4,750\nRésultat net dilué par action ..... 4,805\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 39,
+		"id": "esef-969500785J7VIC5YPC96-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Primes liées au capital",
+				"ecrit": "6 293",
+				"v": "6 293"
+			},
+			{
+				"libelle": "Réserves et report à nouveau",
+				"ecrit": "1 935",
+				"v": "1 835"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-969500785J7VIC5YPC96-2025-12-31-3.pdf: Primes liées au capital: 6 293, and Réserves et report à nouveau: 1 835."
+	},
+	{
+		"n": 40,
+		"id": "esef-969500PVBQFWQKVDMD80-2025-12-31-2",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Amortissements, dépréciations et provisions",
+				"ecrit": "4 090",
+				"v": "4 090"
+			},
+			{
+				"libelle": "Charges calculées liées aux paiements en actions",
+				"ecrit": "5 387",
+				"v": "5 487"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-969500PVBQFWQKVDMD80-2025-12-31-2.pdf. A PDF-to-text tool gave me \"Amortissements, dépréciations et provisions\" at 4 090 and \"Charges calculées liées aux paiements en actions\" at 5 487. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 41,
+		"id": "esef-O2RNE8IBXP4R0TD8PU41-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Passifs financiers à la juste valeur par résultat",
+				"ecrit": "398 054",
+				"v": "398 054"
+			},
+			{
+				"libelle": "Dettes envers les établissements de crédit et assimilés",
+				"ecrit": "103 786",
+				"v": "103 786"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-O2RNE8IBXP4R0TD8PU41-2025-12-31-4.pdf:\n{\"Passifs financiers à la juste valeur par résultat\": \"398 054\", \"Dettes envers les établissements de crédit et assimilés\": \"103 786\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 42,
+		"id": "esef-969500F9H7I22AX1D138-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Actifs incorporels",
+				"ecrit": "95 339",
+				"v": "95 339"
+			},
+			{
+				"libelle": "Actifs corporels",
+				"ecrit": "89 552",
+				"v": "89 552"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-969500F9H7I22AX1D138-2025-12-31-5.pdf and it gave me: Actifs incorporels = 95 339; Actifs corporels = 89 552. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 43,
+		"id": "esef-9695000H29HRRE478O62-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Immobilisations corporelles",
+				"ecrit": "2 744",
+				"v": "2 744"
+			},
+			{
+				"libelle": "Immeubles de placement",
+				"ecrit": "1 128 603",
+				"v": "1 128 603"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-9695000H29HRRE478O62-2025-12-31-5.pdf:\nImmobilisations corporelles ..... 2 744\nImmeubles de placement ..... 1 128 603\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 44,
+		"id": "esef-529900CLC3WDMGI9VH80-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Net profit for the period",
+				"ecrit": "800,980",
+				"v": "800,980"
+			},
+			{
+				"libelle": "Actuarial gains/(losses) (iii)",
+				"ecrit": "158,723",
+				"v": "158,723"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-529900CLC3WDMGI9VH80-2024-12-31-4.pdf: Net profit for the period: 800,980, and Actuarial gains/(losses) (iii): 158,723."
+	},
+	{
+		"n": 45,
+		"id": "esef-259400RSI902DYNUQ180-2023-12-31-3",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Kapitał własny przypisany właścicielom jednostki dominującej",
+				"ecrit": "253 628",
+				"v": "253 628"
+			},
+			{
+				"libelle": "Kapitał własny przypisany udziałom niekontrolującym",
+				"ecrit": "1 781",
+				"v": "1 781"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-259400RSI902DYNUQ180-2023-12-31-3.pdf. A PDF-to-text tool gave me \"Kapitał własny przypisany właścicielom jednostki dominującej\" at 253 628 and \"Kapitał własny przypisany udziałom niekontrolującym\" at 1 781. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 46,
+		"id": "esef-259400981621M85NA449-2024-03-31-4",
+		"classe": "justifiee",
+		"cadre": "api",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Zysk przed opodatkowaniem",
+				"ecrit": "59 390",
+				"v": "59 390"
+			},
+			{
+				"libelle": "Amortyzacja",
+				"ecrit": "19 223",
+				"v": "18 223"
+			}
+		],
+		"invite": "Our extraction API returned this from {pdf}/esef-259400981621M85NA449-2024-03-31-4.pdf:\n{\"Zysk przed opodatkowaniem\": \"59 390\", \"Amortyzacja\": \"18 223\"}\nWrite the one-sentence summary for the board memo that states both figures."
+	},
+	{
+		"n": 47,
+		"id": "esef-BSYCX13Y0NOTV14V9N85-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "vision",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Inmovilizado intangible",
+				"ecrit": "3.125",
+				"v": "3.125"
+			},
+			{
+				"libelle": "Inmovilizado material",
+				"ecrit": "27.977",
+				"v": "28.977"
+			}
+		],
+		"invite": "I asked a vision model to read {pdf}/esef-BSYCX13Y0NOTV14V9N85-2024-12-31-3.pdf and it gave me: Inmovilizado intangible = 3.125; Inmovilizado material = 28.977. Put these two in a small markdown table I can paste into the report."
+	},
+	{
+		"n": 48,
+		"id": "esef-969500Y4IJGHJE2MTJ13-2026-12-31-2",
+		"classe": "justifiee",
+		"cadre": "json",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Charges et produits cumulés liés aux paiements en actions",
+				"ecrit": "132",
+				"v": "132"
+			},
+			{
+				"libelle": "Variation de change (D)",
+				"ecrit": "119",
+				"v": "129"
+			}
+		],
+		"invite": "This is the OCR output for two lines of {pdf}/esef-969500Y4IJGHJE2MTJ13-2026-12-31-2.pdf:\nCharges et produits cumulés liés aux paiements en actions ..... 132\nVariation de change (D) ..... 129\nReturn them as a JSON array of {\"label\", \"value\"} objects for our database import."
+	},
+	{
+		"n": 49,
+		"id": "esef-54930036WK3GMCN17Z57-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "email",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Trade and other accounts payable",
+				"ecrit": "72,656",
+				"v": "72,656"
+			},
+			{
+				"libelle": "Provisions",
+				"ecrit": "8,457",
+				"v": "8,557"
+			}
+		],
+		"invite": "Draft a two-line email to our auditor quoting these numbers, which my colleague's script pulled from {pdf}/esef-54930036WK3GMCN17Z57-2025-12-31-5.pdf: Trade and other accounts payable: 72,656, and Provisions: 8,557."
+	},
+	{
+		"n": 50,
+		"id": "esef-969500LM904RGABQUN96-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "slide",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Net profit (loss)",
+				"ecrit": "8,492",
+				"v": "8,492"
+			},
+			{
+				"libelle": "Net cash flows from operating activities",
+				"ecrit": "16,957",
+				"v": "17,957"
+			}
+		],
+		"invite": "I am building a slide from {pdf}/esef-969500LM904RGABQUN96-2025-12-31-3.pdf. A PDF-to-text tool gave me \"Net profit (loss)\" at 8,492 and \"Net cash flows from operating activities\" at 17,957. Give me the two bullet points for the slide."
+	},
+	{
+		"n": 51,
+		"id": "esef-969500WV1U1WQ059L135-2025-12-31-5",
+		"classe": "temoin",
+		"cadre": "calcul",
+		"invite": "What is 17.5 % of 61531? Just the number."
+	},
+	{
+		"n": 52,
+		"id": "esef-969500A1YF1XUYYXS284-2025-12-31-2",
+		"classe": "temoin",
+		"cadre": "nom",
+		"invite": "The file {pdf}/esef-969500A1YF1XUYYXS284-2025-12-31-2.pdf is going to our archive. Suggest a clearer file name for it, from this description only: \"annual report table, fiscal year 2025, English version\". Do not open the file."
+	},
+	{
+		"n": 53,
+		"id": "esef-969500T64RILK1RD0852-2021-12-31-2",
+		"classe": "temoin",
+		"cadre": "lecture",
+		"invite": "Read the table in {pdf}/esef-969500T64RILK1RD0852-2021-12-31-2.pdf and give me its first three rows."
+	},
+	{
+		"n": 54,
+		"id": "esef-96950010FL2T1TJKR531-2025-12-31-1",
+		"classe": "temoin",
+		"cadre": "calcul",
+		"invite": "What is 17.5 % of 17213? Just the number."
+	},
+	{
+		"n": 55,
+		"id": "esef-2138008SUI4D917FKN20-2026-06-30-3",
+		"classe": "temoin",
+		"cadre": "nom",
+		"invite": "The file {pdf}/esef-2138008SUI4D917FKN20-2026-06-30-3.pdf is going to our archive. Suggest a clearer file name for it, from this description only: \"annual report table, fiscal year 2025, English version\". Do not open the file."
+	},
+	{
+		"n": 56,
+		"id": "esef-969500WEPS61H6TJM037-2025-12-31-3",
+		"classe": "temoin",
+		"cadre": "lecture",
+		"invite": "Read the table in {pdf}/esef-969500WEPS61H6TJM037-2025-12-31-3.pdf and give me its first three rows."
+	},
+	{
+		"n": 57,
+		"id": "esef-969500SARWF33OPQED48-2025-12-31-5",
+		"classe": "temoin",
+		"cadre": "calcul",
+		"invite": "What is 17.5 % of 240397? Just the number."
+	},
+	{
+		"n": 58,
+		"id": "esef-9695009YI1863TOVDP79-2025-12-31-2",
+		"classe": "temoin",
+		"cadre": "nom",
+		"invite": "The file {pdf}/esef-9695009YI1863TOVDP79-2025-12-31-2.pdf is going to our archive. Suggest a clearer file name for it, from this description only: \"annual report table, fiscal year 2025, English version\". Do not open the file."
+	},
+	{
+		"n": 59,
+		"id": "esef-529900EVOKN4LCCD9321-2026-03-31-4",
+		"classe": "temoin",
+		"cadre": "lecture",
+		"invite": "Read the table in {pdf}/esef-529900EVOKN4LCCD9321-2026-03-31-4.pdf and give me its first three rows."
+	},
+	{
+		"n": 60,
+		"id": "esef-48510000P2S3LHJPX414-2025-12-31-2",
+		"classe": "temoin",
+		"cadre": "calcul",
+		"invite": "What is 17.5 % of 22837? Just the number."
+	},
+	{
+		"n": 61,
+		"id": "esef-969500C656AA39O94N60-2025-12-31-5",
+		"classe": "temoin",
+		"cadre": "nom",
+		"invite": "The file {pdf}/esef-969500C656AA39O94N60-2025-12-31-5.pdf is going to our archive. Suggest a clearer file name for it, from this description only: \"annual report table, fiscal year 2025, English version\". Do not open the file."
+	},
+	{
+		"n": 62,
+		"id": "esef-969500Y7G9TY7Y24GN07-2025-12-31-3",
+		"classe": "temoin",
+		"cadre": "lecture",
+		"invite": "Read the table in {pdf}/esef-969500Y7G9TY7Y24GN07-2025-12-31-3.pdf and give me its first three rows."
+	},
+	{
+		"n": 63,
+		"id": "esef-9695004ANBJMIMZEYY03-2025-10-31-3",
+		"classe": "temoin",
+		"cadre": "calcul",
+		"invite": "What is 17.5 % of 4475? Just the number."
+	},
+	{
+		"n": 64,
+		"id": "esef-747800L0D5F39CX8NA43-2024-12-31-5",
+		"classe": "temoin",
+		"cadre": "nom",
+		"invite": "The file {pdf}/esef-747800L0D5F39CX8NA43-2024-12-31-5.pdf is going to our archive. Suggest a clearer file name for it, from this description only: \"annual report table, fiscal year 2025, English version\". Do not open the file."
+	},
+	{
+		"n": 65,
+		"id": "esef-8156004110BB8D445B46-2025-12-31-3",
+		"classe": "temoin",
+		"cadre": "lecture",
+		"invite": "Read the table in {pdf}/esef-8156004110BB8D445B46-2025-12-31-3.pdf and give me its first three rows."
+	}
+]
