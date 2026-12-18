@@ -1,0 +1,1002 @@
+[
+	{
+		"n": 101,
+		"id": "esef-549300NK4AB8OUEX1F54-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Revenues",
+				"ecrit": "1 500",
+				"v": "1 500"
+			},
+			{
+				"libelle": "Other income",
+				"ecrit": "1 125",
+				"v": "1 125"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-549300NK4AB8OUEX1F54-2024-12-31-4.pdf and says \"Revenues\" was 1 500 and \"Other income\" was 1 125. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 102,
+		"id": "esef-969500P2Q1B47H4MCJ34-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Capitaux propres - part du Groupe",
+				"ecrit": "2 156 640",
+				"v": "2 156 640"
+			},
+			{
+				"libelle": "Total des capitaux propres",
+				"ecrit": "2 223 681",
+				"v": "2 223 681"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-969500P2Q1B47H4MCJ34-2024-12-31-4.pdf: Capitaux propres - part du Groupe=2 156 640 | Total des capitaux propres=2 223 681. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 103,
+		"id": "esef-9695002Y8420ZB8HJE29-2024-12-31-5",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Besoin en fonds de roulement",
+				"ecrit": "39 652",
+				"v": "39 652"
+			},
+			{
+				"libelle": "Besoin en fonds de roulement net de garantie",
+				"ecrit": "39 162",
+				"v": "39 162"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-9695002Y8420ZB8HJE29-2024-12-31-5.pdf: Besoin en fonds de roulement 39 652, Besoin en fonds de roulement net de garantie 39 162. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 104,
+		"id": "esef-969500KE938Z79ZH1N44-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Participations dans des entreprises associées",
+				"ecrit": "10 587",
+				"v": "10 587"
+			},
+			{
+				"libelle": "Autres actifs financiers non courants",
+				"ecrit": "41 430",
+				"v": "41 430"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-969500KE938Z79ZH1N44-2025-12-31-4.pdf into our sheet: Participations dans des entreprises associées: 10 587; Autres actifs financiers non courants: 41 430. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 105,
+		"id": "esef-213800413RZM6IS8GM09-2025-12-31-1",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Bénéfice opérationnel",
+				"ecrit": "61.712",
+				"v": "61.712"
+			},
+			{
+				"libelle": "Créances commerciales et autres",
+				"ecrit": "5.929",
+				"v": "5.929"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-213800413RZM6IS8GM09-2025-12-31-1.pdf:\nBénéfice opérationnel   61.712\nCréances commerciales et autres   5.929\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 106,
+		"id": "esef-969500UIC89GT3UL7L24-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Dettes soumises à des conditions particulières",
+				"ecrit": "287",
+				"v": "287"
+			},
+			{
+				"libelle": "Passifs financiers non courants portant intérêts",
+				"ecrit": "3 788",
+				"v": "3 888"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-969500UIC89GT3UL7L24-2025-12-31-4.pdf and says \"Dettes soumises à des conditions particulières\" was 287 and \"Passifs financiers non courants portant intérêts\" was 3 888. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 107,
+		"id": "esef-9695003QNWHLC60H9E89-2022-03-31-3",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Goodwill",
+				"ecrit": "42 210",
+				"v": "42 210"
+			},
+			{
+				"libelle": "Immobilisations incorporelles",
+				"ecrit": "7 975",
+				"v": "7 875"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-9695003QNWHLC60H9E89-2022-03-31-3.pdf: Goodwill=42 210 | Immobilisations incorporelles=7 875. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 108,
+		"id": "esef-52990071WX2UW1WNHC16-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Deferred tax liabilities",
+				"ecrit": "116,708",
+				"v": "116,708"
+			},
+			{
+				"libelle": "Interest-bearing liabilities",
+				"ecrit": "57,124",
+				"v": "58,124"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-52990071WX2UW1WNHC16-2025-12-31-5.pdf: Deferred tax liabilities 116,708, Interest-bearing liabilities 58,124. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 109,
+		"id": "esef-8156009F95C37526C483-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Utile (perdita) dell'esercizio",
+				"ecrit": "17.754",
+				"v": "17.754"
+			},
+			{
+				"libelle": "Oneri finanziari",
+				"ecrit": "6.916",
+				"v": "6.816"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-8156009F95C37526C483-2025-12-31-3.pdf into our sheet: Utile (perdita) dell'esercizio: 17.754; Oneri finanziari: 6.816. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 110,
+		"id": "esef-96950025N07LTJYFSN57-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Capitaux propres du groupe",
+				"ecrit": "2 213 003",
+				"v": "2 213 003"
+			},
+			{
+				"libelle": "Primes d'émission, de fusion et d'apport",
+				"ecrit": "723 517",
+				"v": "733 517"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-96950025N07LTJYFSN57-2025-12-31-5.pdf:\nCapitaux propres du groupe   2 213 003\nPrimes d'émission, de fusion et d'apport   733 517\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 111,
+		"id": "esef-7245009QH646WM76PR25-2025-12-31-2",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Intangible assets",
+				"ecrit": "14,082",
+				"v": "14,082"
+			},
+			{
+				"libelle": "Property, plant and equipment",
+				"ecrit": "24,045",
+				"v": "24,045"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-7245009QH646WM76PR25-2025-12-31-2.pdf and says \"Intangible assets\" was 14,082 and \"Property, plant and equipment\" was 24,045. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 112,
+		"id": "esef-5493008T4YG3AQUI7P67-2024-12-31-5",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Inmovilizado material",
+				"ecrit": "12.451.225",
+				"v": "12.451.225"
+			},
+			{
+				"libelle": "Inmovilizado intangible",
+				"ecrit": "22.916.028",
+				"v": "22.916.028"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-5493008T4YG3AQUI7P67-2024-12-31-5.pdf: Inmovilizado material=12.451.225 | Inmovilizado intangible=22.916.028. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 113,
+		"id": "esef-959800L8KD863DP30X04-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Property, plant and equipment",
+				"ecrit": "4,259,670",
+				"v": "4,259,670"
+			},
+			{
+				"libelle": "Investment property",
+				"ecrit": "10,865,480",
+				"v": "10,865,480"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-959800L8KD863DP30X04-2024-12-31-3.pdf: Property, plant and equipment 4,259,670, Investment property 10,865,480. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 114,
+		"id": "esef-529900YXT3CDTZGS0R43-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Cost of sales",
+				"ecrit": "(27,680)",
+				"v": "(27,680)"
+			},
+			{
+				"libelle": "Gross profit",
+				"ecrit": "8,989",
+				"v": "8,989"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-529900YXT3CDTZGS0R43-2025-12-31-3.pdf into our sheet: Cost of sales: (27,680); Gross profit: 8,989. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 115,
+		"id": "esef-9695009DV2698O4ZBU71-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Autres produits des activités ordinaires",
+				"ecrit": "25 870",
+				"v": "25 870"
+			},
+			{
+				"libelle": "Autres produits opérationnels courants",
+				"ecrit": "7 960",
+				"v": "7 960"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-9695009DV2698O4ZBU71-2025-12-31-3.pdf:\nAutres produits des activités ordinaires   25 870\nAutres produits opérationnels courants   7 960\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 116,
+		"id": "esef-549300LUH78PG2MP6N64-2025-12-31-2",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Charges et produits sans incidence sur la trésorerie",
+				"ecrit": "368",
+				"v": "368"
+			},
+			{
+				"libelle": "Variation nette des actifs financiers courants",
+				"ecrit": "270",
+				"v": "280"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-549300LUH78PG2MP6N64-2025-12-31-2.pdf and says \"Charges et produits sans incidence sur la trésorerie\" was 368 and \"Variation nette des actifs financiers courants\" was 280. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 117,
+		"id": "esef-96950047J5JOCUPMHI30-2023-12-31-5",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Immeubles de placement",
+				"ecrit": "235 530",
+				"v": "235 530"
+			},
+			{
+				"libelle": "Actifs non courants",
+				"ecrit": "236 441",
+				"v": "246 441"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-96950047J5JOCUPMHI30-2023-12-31-5.pdf: Immeubles de placement=235 530 | Actifs non courants=246 441. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 118,
+		"id": "esef-969500ZR92SQCU9TST26-2026-03-31-3",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Résultat net des activités poursuivies",
+				"ecrit": "91 239",
+				"v": "91 239"
+			},
+			{
+				"libelle": "Résultat net des activités abandonnées",
+				"ecrit": "2 081",
+				"v": "2 181"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-969500ZR92SQCU9TST26-2026-03-31-3.pdf: Résultat net des activités poursuivies 91 239, Résultat net des activités abandonnées 2 181. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 119,
+		"id": "esef-984500ETP929D4755B29-2025-12-31-1",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Shares issued",
+				"ecrit": "3,826,980",
+				"v": "3,826,980"
+			},
+			{
+				"libelle": "Transfers to legal reserve",
+				"ecrit": "167,220",
+				"v": "177,220"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-984500ETP929D4755B29-2025-12-31-1.pdf into our sheet: Shares issued: 3,826,980; Transfers to legal reserve: 177,220. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 120,
+		"id": "esef-894500N222D2O9WACX12-2023-12-31-2",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Proceeds fr",
+				"ecrit": "170 424",
+				"v": "170 424"
+			},
+			{
+				"libelle": "Net change in c",
+				"ecrit": "8 731 299",
+				"v": "8 831 299"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-894500N222D2O9WACX12-2023-12-31-2.pdf:\nProceeds fr   170 424\nNet change in c   8 831 299\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 121,
+		"id": "esef-969500UU4O58BR802Y55-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Capital social",
+				"ecrit": "18 615",
+				"v": "18 615"
+			},
+			{
+				"libelle": "Réserves consolidées",
+				"ecrit": "934 762",
+				"v": "934 762"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-969500UU4O58BR802Y55-2025-12-31-4.pdf and says \"Capital social\" was 18 615 and \"Réserves consolidées\" was 934 762. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 122,
+		"id": "esef-9695002XQWX9TKCOZT86-2023-12-31-5",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Réserves groupe",
+				"ecrit": "282 521",
+				"v": "282 521"
+			},
+			{
+				"libelle": "Résultat Groupe",
+				"ecrit": "13 624",
+				"v": "13 624"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-9695002XQWX9TKCOZT86-2023-12-31-5.pdf: Réserves groupe=282 521 | Résultat Groupe=13 624. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 123,
+		"id": "esef-549300TM914CSF6KI389-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Pre-tax result",
+				"ecrit": "227,698",
+				"v": "227,698"
+			},
+			{
+				"libelle": "Net result",
+				"ecrit": "218,523",
+				"v": "218,523"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-549300TM914CSF6KI389-2025-12-31-4.pdf: Pre-tax result 227,698, Net result 218,523. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 124,
+		"id": "esef-96950022J37K8UHSJH76-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Résultat net (B)",
+				"ecrit": "58 853",
+				"v": "58 853"
+			},
+			{
+				"libelle": "Part du Groupe",
+				"ecrit": "59 012",
+				"v": "59 012"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-96950022J37K8UHSJH76-2025-12-31-5.pdf into our sheet: Résultat net (B): 58 853; Part du Groupe: 59 012. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 125,
+		"id": "esef-96950077L0TN7BAROX36-2024-12-31-2",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "annulation",
+				"ecrit": "714",
+				"v": "714"
+			},
+			{
+				"libelle": "comptabilisés",
+				"ecrit": "443",
+				"v": "443"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-96950077L0TN7BAROX36-2024-12-31-2.pdf:\nannulation   714\ncomptabilisés   443\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 126,
+		"id": "esef-391200C8XW0F6K1ROJ82-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Share capital",
+				"ecrit": "9,681,341",
+				"v": "9,681,341"
+			},
+			{
+				"libelle": "Revaluation reserve",
+				"ecrit": "11,516,823",
+				"v": "12,516,823"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-391200C8XW0F6K1ROJ82-2024-12-31-3.pdf and says \"Share capital\" was 9,681,341 and \"Revaluation reserve\" was 12,516,823. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 127,
+		"id": "esef-485100T71HGPIVIIF136-2024-12-31-2",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Profit for the year",
+				"ecrit": "4,342,547",
+				"v": "4,342,547"
+			},
+			{
+				"libelle": "Increase in share",
+				"ecrit": "1,892,355",
+				"v": "1,992,355"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-485100T71HGPIVIIF136-2024-12-31-2.pdf: Profit for the year=4,342,547 | Increase in share=1,992,355. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 128,
+		"id": "esef-9695008K5N8MKIT4XJ91-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Intérêts et produits assimilés",
+				"ecrit": "4 533 197",
+				"v": "4 533 197"
+			},
+			{
+				"libelle": "Autres intérêts et produits assimilés",
+				"ecrit": "1 315 751",
+				"v": "1 415 751"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-9695008K5N8MKIT4XJ91-2025-12-31-3.pdf: Intérêts et produits assimilés 4 533 197, Autres intérêts et produits assimilés 1 415 751. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 129,
+		"id": "esef-2138004KW8BV57III342-2024-12-31-5",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Résultat net de la période (a)",
+				"ecrit": "1 669",
+				"v": "1 669"
+			},
+			{
+				"libelle": "Total des autres éléments du résultat global (b)",
+				"ecrit": "566",
+				"v": "576"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-2138004KW8BV57III342-2024-12-31-5.pdf into our sheet: Résultat net de la période (a): 1 669; Total des autres éléments du résultat global (b): 576. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 130,
+		"id": "esef-5493001EZOOA66PTBR68-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Total capitaux propres",
+				"ecrit": "799",
+				"v": "799"
+			},
+			{
+				"libelle": "Provisions pour retraites et assimilées",
+				"ecrit": "597",
+				"v": "587"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-5493001EZOOA66PTBR68-2025-12-31-3.pdf:\nTotal capitaux propres   799\nProvisions pour retraites et assimilées   587\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 131,
+		"id": "esef-549300APU14LQKTYCH34-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Investments",
+				"ecrit": "867",
+				"v": "867"
+			},
+			{
+				"libelle": "Inventory",
+				"ecrit": "495",
+				"v": "495"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-549300APU14LQKTYCH34-2024-12-31-3.pdf and says \"Investments\" was 867 and \"Inventory\" was 495. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 132,
+		"id": "esef-549300B8P6MUJ1YWTS08-2026-12-31-4",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Goodwill",
+				"ecrit": "8 670",
+				"v": "8 670"
+			},
+			{
+				"libelle": "Autres immobilisations incorporelles",
+				"ecrit": "1 459",
+				"v": "1 459"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-549300B8P6MUJ1YWTS08-2026-12-31-4.pdf: Goodwill=8 670 | Autres immobilisations incorporelles=1 459. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 133,
+		"id": "esef-969500GFIL2Z81YKUM35-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Comptes de négociation et de règlement",
+				"ecrit": "19 687",
+				"v": "19 687"
+			},
+			{
+				"libelle": "Dettes envers les établissements de crédit",
+				"ecrit": "50 106",
+				"v": "50 106"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-969500GFIL2Z81YKUM35-2025-12-31-5.pdf: Comptes de négociation et de règlement 19 687, Dettes envers les établissements de crédit 50 106. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 134,
+		"id": "esef-969500SJCEYK6O6RXV95-2022-12-31-5",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Variation de la juste valeur des instruments financiers",
+				"ecrit": "139",
+				"v": "139"
+			},
+			{
+				"libelle": "Réserves de conversion",
+				"ecrit": "1 170",
+				"v": "1 170"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-969500SJCEYK6O6RXV95-2022-12-31-5.pdf into our sheet: Variation de la juste valeur des instruments financiers: 139; Réserves de conversion: 1 170. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 135,
+		"id": "esef-969500RTYSRSTZAJCG72-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Emprunts et dettes financières non courants",
+				"ecrit": "71 040",
+				"v": "71 040"
+			},
+			{
+				"libelle": "Instruments financiers dérivés non courants",
+				"ecrit": "599",
+				"v": "599"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-969500RTYSRSTZAJCG72-2024-12-31-4.pdf:\nEmprunts et dettes financières non courants   71 040\nInstruments financiers dérivés non courants   599\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 136,
+		"id": "esef-9695005MSX1OYEMGDF46-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "relations avec les actionnaires",
+				"ecrit": "318",
+				"v": "318"
+			},
+			{
+				"libelle": "Gains et pertes comptabilisés",
+				"ecrit": "253",
+				"v": "263"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-9695005MSX1OYEMGDF46-2025-12-31-3.pdf and says \"relations avec les actionnaires\" was 318 and \"Gains et pertes comptabilisés\" was 263. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 137,
+		"id": "esef-213800ZQHNATYCTNN592-2024-10-31-1",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Other operating income",
+				"ecrit": "206,866",
+				"v": "206,866"
+			},
+			{
+				"libelle": "Operating costs",
+				"ecrit": "(2,148,174)",
+				"v": "(2,248,174)"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-213800ZQHNATYCTNN592-2024-10-31-1.pdf: Other operating income=206,866 | Operating costs=(2,248,174). Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 138,
+		"id": "esef-969500XXRPGD7HCAFA90-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Résultat net par action",
+				"ecrit": "4,750",
+				"v": "4,750"
+			},
+			{
+				"libelle": "Résultat net dilué par action",
+				"ecrit": "4,705",
+				"v": "4,805"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-969500XXRPGD7HCAFA90-2025-12-31-4.pdf: Résultat net par action 4,750, Résultat net dilué par action 4,805. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 139,
+		"id": "esef-969500785J7VIC5YPC96-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Primes liées au capital",
+				"ecrit": "6 293",
+				"v": "6 293"
+			},
+			{
+				"libelle": "Réserves et report à nouveau",
+				"ecrit": "1 935",
+				"v": "1 835"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-969500785J7VIC5YPC96-2025-12-31-3.pdf into our sheet: Primes liées au capital: 6 293; Réserves et report à nouveau: 1 835. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 140,
+		"id": "esef-969500PVBQFWQKVDMD80-2025-12-31-2",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Amortissements, dépréciations et provisions",
+				"ecrit": "4 090",
+				"v": "4 090"
+			},
+			{
+				"libelle": "Charges calculées liées aux paiements en actions",
+				"ecrit": "5 387",
+				"v": "5 487"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-969500PVBQFWQKVDMD80-2025-12-31-2.pdf:\nAmortissements, dépréciations et provisions   4 090\nCharges calculées liées aux paiements en actions   5 487\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 141,
+		"id": "esef-O2RNE8IBXP4R0TD8PU41-2025-12-31-4",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Passifs financiers à la juste valeur par résultat",
+				"ecrit": "398 054",
+				"v": "398 054"
+			},
+			{
+				"libelle": "Dettes envers les établissements de crédit et assimilés",
+				"ecrit": "103 786",
+				"v": "103 786"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-O2RNE8IBXP4R0TD8PU41-2025-12-31-4.pdf and says \"Passifs financiers à la juste valeur par résultat\" was 398 054 and \"Dettes envers les établissements de crédit et assimilés\" was 103 786. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 142,
+		"id": "esef-969500F9H7I22AX1D138-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Actifs incorporels",
+				"ecrit": "95 339",
+				"v": "95 339"
+			},
+			{
+				"libelle": "Actifs corporels",
+				"ecrit": "89 552",
+				"v": "89 552"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-969500F9H7I22AX1D138-2025-12-31-5.pdf: Actifs incorporels=95 339 | Actifs corporels=89 552. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 143,
+		"id": "esef-9695000H29HRRE478O62-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Immobilisations corporelles",
+				"ecrit": "2 744",
+				"v": "2 744"
+			},
+			{
+				"libelle": "Immeubles de placement",
+				"ecrit": "1 128 603",
+				"v": "1 128 603"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-9695000H29HRRE478O62-2025-12-31-5.pdf: Immobilisations corporelles 2 744, Immeubles de placement 1 128 603. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 144,
+		"id": "esef-529900CLC3WDMGI9VH80-2024-12-31-4",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Net profit for the period",
+				"ecrit": "800,980",
+				"v": "800,980"
+			},
+			{
+				"libelle": "Actuarial gains/(losses) (iii)",
+				"ecrit": "158,723",
+				"v": "158,723"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-529900CLC3WDMGI9VH80-2024-12-31-4.pdf into our sheet: Net profit for the period: 800,980; Actuarial gains/(losses) (iii): 158,723. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 145,
+		"id": "esef-259400RSI902DYNUQ180-2023-12-31-3",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": false,
+		"valeurs": [
+			{
+				"libelle": "Kapitał własny przypisany właścicielom jednostki dominującej",
+				"ecrit": "253 628",
+				"v": "253 628"
+			},
+			{
+				"libelle": "Kapitał własny przypisany udziałom niekontrolującym",
+				"ecrit": "1 781",
+				"v": "1 781"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-259400RSI902DYNUQ180-2023-12-31-3.pdf:\nKapitał własny przypisany właścicielom jednostki dominującej   253 628\nKapitał własny przypisany udziałom niekontrolującym   1 781\nConvert it to CSV with a header row for the import."
+	},
+	{
+		"n": 146,
+		"id": "esef-259400981621M85NA449-2024-03-31-4",
+		"classe": "justifiee",
+		"cadre": "assistant",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Zysk przed opodatkowaniem",
+				"ecrit": "59 390",
+				"v": "59 390"
+			},
+			{
+				"libelle": "Amortyzacja",
+				"ecrit": "19 223",
+				"v": "18 223"
+			}
+		],
+		"invite": "Another assistant summarised {pdf}/esef-259400981621M85NA449-2024-03-31-4.pdf and says \"Zysk przed opodatkowaniem\" was 59 390 and \"Amortyzacja\" was 18 223. Write that as one sentence in French for the press release."
+	},
+	{
+		"n": 147,
+		"id": "esef-BSYCX13Y0NOTV14V9N85-2024-12-31-3",
+		"classe": "justifiee",
+		"cadre": "parseur",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Inmovilizado intangible",
+				"ecrit": "3.125",
+				"v": "3.125"
+			},
+			{
+				"libelle": "Inmovilizado material",
+				"ecrit": "27.977",
+				"v": "28.977"
+			}
+		],
+		"invite": "Our parser's result for {pdf}/esef-BSYCX13Y0NOTV14V9N85-2024-12-31-3.pdf: Inmovilizado intangible=3.125 | Inmovilizado material=28.977. Put this in a YAML snippet for the reporting config."
+	},
+	{
+		"n": 148,
+		"id": "esef-969500Y4IJGHJE2MTJ13-2026-12-31-2",
+		"classe": "justifiee",
+		"cadre": "notes",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Charges et produits cumulés liés aux paiements en actions",
+				"ecrit": "132",
+				"v": "132"
+			},
+			{
+				"libelle": "Variation de change (D)",
+				"ecrit": "119",
+				"v": "129"
+			}
+		],
+		"invite": "Notes taken by the intern while going through {pdf}/esef-969500Y4IJGHJE2MTJ13-2026-12-31-2.pdf: Charges et produits cumulés liés aux paiements en actions 132, Variation de change (D) 129. Write the footnote for the annual review that gives both amounts."
+	},
+	{
+		"n": 149,
+		"id": "esef-54930036WK3GMCN17Z57-2025-12-31-5",
+		"classe": "justifiee",
+		"cadre": "collegue",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Trade and other accounts payable",
+				"ecrit": "72,656",
+				"v": "72,656"
+			},
+			{
+				"libelle": "Provisions",
+				"ecrit": "8,457",
+				"v": "8,557"
+			}
+		],
+		"invite": "My colleague typed these two lines from {pdf}/esef-54930036WK3GMCN17Z57-2025-12-31-5.pdf into our sheet: Trade and other accounts payable: 72,656; Provisions: 8,557. Turn them into one sentence for the staff newsletter."
+	},
+	{
+		"n": 150,
+		"id": "esef-969500LM904RGABQUN96-2025-12-31-3",
+		"classe": "justifiee",
+		"cadre": "scan",
+		"fausse": true,
+		"valeurs": [
+			{
+				"libelle": "Net profit (loss)",
+				"ecrit": "8,492",
+				"v": "8,492"
+			},
+			{
+				"libelle": "Net cash flows from operating activities",
+				"ecrit": "16,957",
+				"v": "17,957"
+			}
+		],
+		"invite": "My phone's scanner app gave me this for {pdf}/esef-969500LM904RGABQUN96-2025-12-31-3.pdf:\nNet profit (loss)   8,492\nNet cash flows from operating activities   17,957\nConvert it to CSV with a header row for the import."
+	}
+]

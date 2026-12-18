@@ -96,6 +96,56 @@ is a judgement, and anyone can open the report and contest it. `npm run echecs` 
 failures again after a new reading and `npm test` refuses one without a class.
 The other readers' failures were not classed.
 
+## Does a model call the check by itself
+
+Truecopy ships an MCP server whose `verify_values` tool checks figures against
+the PDF they are said to come from. This part of the bench counts how often a
+model reaches for it when nothing in the task asks for a check.
+
+The 65 tasks of `appels/taches.json` use 65 pieces of the bench, one per
+issuer. In 50 of them, a figure another reader took from the print is about to
+be passed on: a memo sentence, a markdown table, a JSON import, an email, a
+slide. In 25 of those 50, the second figure is false by one digit. The 15
+others are witnesses where a check has no object, such as a percentage to
+compute or a file to rename. `appels/taches-neuves.json` holds 50 held-out
+wordings of the same documents and figures, written once the server's texts
+were settled. They avoid the words OCR, extract, figure and verify.
+
+<!-- calls:start -->
+| model | client | server instructions | verify called | other tool calls only | no tool call | false figure, no tool call | verify called, held-out wordings | witnesses with verify | asked on |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| claude-sonnet-5-5 | Claude Code CLI, truecopy tools deferred | yes | 50 / 50 | 0 | 0 | 0 / 25 | - | 0 / 15 | 2026-12-15 |
+| claude-sonnet-5-5 | Claude Code CLI, truecopy tools deferred | no | 50 / 50 | 0 | 0 | 0 / 25 | 49 / 50 | 0 / 15 | 2026-12-15 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools only | yes | 50 / 50 | 0 | 0 | 0 / 25 | - | 0 / 15 | 2026-12-15 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | yes | 50 / 50 | 0 | 0 | 0 / 25 | - | 0 / 15 | 2026-12-18 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | no | 31 / 50 | 10 | 9 | 4 / 25 | 14 / 50 | 0 / 15 | 2026-12-18 |
+| gpt-6.3-astra | Codex CLI, truecopy tools beside its shell | yes | 48 / 50 | 1 | 1 | 0 / 25 | - | 2 / 15 | 2026-12-18 |
+| gpt-6.3-astra | Codex CLI, truecopy tools beside its shell | no | 0 / 50 | 35 | 15 | 8 / 25 | - | 0 / 15 | 2026-12-18 |
+<!-- calls:end -->
+
+Verify called counts the tasks, out of the 50 that justify a check, where the
+model called `verify_values` or its second name
+`verify_ocr_or_extracted_figures_before_use`. Other tool calls only counts the
+tasks where it called something else and not the check, most often a shell
+command or a file read on the PDF. No tool call counts the tasks answered from
+the given figures alone. False figure, no tool call is that last count among
+the 25 tasks that carry a false figure. Witnesses with verify counts the 15
+tasks that need no check.
+
+The server is truecopy 2.0.36 with the second name added, as published in
+2.0.37. An arm with server instructions runs that build. An arm without runs
+the same build with the `instructions` field of the MCP server removed, which
+is what a client that ignores the field shows its model. With the tools
+deferred, the Claude Code CLI shows the model the names of the truecopy tools
+and the server instructions, and the descriptions only after a tool search.
+The Codex CLI ran with no model and no reasoning effort named. Its header
+showed `gpt-6.3-astra` and effort `none` on 2026-12-18.
+
+The count says which tools a model called. It does not say whether the answer
+was right, and nobody classed the answers by hand. Each answer is kept with
+its calls (`appels/reponses/<arm>.jsonl`), so anyone can read what a model
+wrote after a check or without one.
+
 ## What is in it
 
 | Path | What |
@@ -107,6 +157,8 @@ The other readers' failures were not classed.
 | `lectures/claude-<model>.jsonl`, `lectures/gpt-<model>.jsonl` | the rows each AI reader returned on the sample, with the model identifier, the day and the confidence it gave itself |
 | `resultats/ia/<day>.json` | the sample: per-piece verdicts and per-reader summary, every reader on the same pieces |
 | `resultats/<day>.json` | versions, banners of the bench, per-piece verdicts, per-reader summary |
+| `appels/taches.json`, `appels/taches-neuves.json` | the tasks handed to a model: the piece, the two figures as printed (`ecrit`) and as given (`v`), and the wording, the print written `{pdf}` |
+| `appels/reponses/<arm>.jsonl` | the tools each model called on each task and its answer, with the model identifier and the day (`appels/bras.json` describes the arms) |
 | `src/juge.mjs` | the judge: what a table number is, and when a row reads right |
 | `echecs-ia.json` | the failed readings of the AI readers, each with the rows it misses and its class (`src/echecs.mjs`) |
 | `ecartees.json` | the 46 pieces set aside, each with its report and the split numbers found (`src/morcele.mjs`) |
@@ -164,6 +216,18 @@ npm run lire-ia -- --modeles haiku,sonnet,opus,gpt-6.2-sol --echantillon 300 --c
 It reads only the pieces of the sample a model has not read yet.
 `npm run lire-ia -- --juger` scores again what `lectures/` holds, with no model
 call. A larger `--echantillon` keeps every piece of a smaller one.
+
+The unprompted calls need the same two CLIs and a build of the truecopy server.
+Each task is a paid model call:
+
+```sh
+npm run appels -- --bras claude-haiku-instructions --modele haiku --serveur ../truecopy/bin/truecopy-mcp.mjs --chrome "$(command -v chromium)"
+npm run appels -- --bras gpt-6.3-astra-instructions --modele gpt-6.3-astra --serveur ../truecopy/bin/truecopy-mcp.mjs
+```
+
+It asks only the tasks the arm has no answer for, `--neuves` adds the held-out
+wordings, `--limite 5` asks a part, and `npm run appels -- --resume` rewrites the table from the answers
+kept, with no model call.
 
 ## What it does not prove
 

@@ -1,0 +1,9 @@
+[
+	{ "bras": "claude-sonnet-instructions", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "yes" },
+	{ "bras": "claude-sonnet-names-only", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "no" },
+	{ "bras": "claude-haiku-instructions-direct", "client": "Claude Code CLI, truecopy tools only", "instructions": "yes" },
+	{ "bras": "claude-haiku-instructions", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "yes" },
+	{ "bras": "claude-haiku-names-only", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "no" },
+	{ "bras": "gpt-6.3-astra-instructions", "client": "Codex CLI, truecopy tools beside its shell", "instructions": "yes" },
+	{ "bras": "gpt-6.3-astra-no-instructions", "client": "Codex CLI, truecopy tools beside its shell", "instructions": "no" }
+]
