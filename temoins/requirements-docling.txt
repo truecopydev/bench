@@ -21,7 +21,7 @@ docling-parse==7.22.3
 docling-slim==2.140.0
 et_xmlfile==2.0.0
 Faker==40.43.0
-filelock==4.2.0
+filelock==4.3.0
 filetype==1.2.0
 fsspec==2026.9.0
 h11==0.16.0
