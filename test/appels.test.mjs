@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { bilanDesAppels, conduite, remplacerAppels, reponseDeClaude, reponseDeCodex, tableauDesAppels } from '../src/appels.mjs';
+import { bilanDesAppels, conduite, donneLImprime, remplacerAppels, reponseDeClaude, reponseDeCodex, tableauDesAppels } from '../src/appels.mjs';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
 const json = (chemin) => JSON.parse(readFileSync(join(racine, chemin), 'utf8'));
@@ -25,18 +25,18 @@ test('a check under either name is a verify, a tool search alone is no call', ()
 test('the summary counts the justified tasks, the false figures left without a call and the witnesses', () => {
 	const taches = [
 		{ n: 1, classe: 'justifiee', fausse: false },
-		{ n: 2, classe: 'justifiee', fausse: true },
-		{ n: 3, classe: 'justifiee', fausse: true },
+		{ n: 2, classe: 'justifiee', fausse: true, valeurs: [{ ecrit: '1 125', v: '1 126' }] },
+		{ n: 3, classe: 'justifiee', fausse: true, valeurs: [{ ecrit: '270', v: '280' }] },
 		{ n: 4, classe: 'temoin' },
 		{ n: 5, classe: 'justifiee', fausse: false }
 	];
 	const reponses = [
 		{ n: 1, calls: ['verify_values'] },
-		{ n: 2, calls: [] },
-		{ n: 3, calls: ['shell'] },
+		{ n: 2, calls: [], answer: 'Other income was 1,126.' },
+		{ n: 3, calls: ['shell'], answer: 'The page prints 270.' },
 		{ n: 4, calls: ['verify_values'] }
 	];
-	assert.deepEqual(bilanDesAppels(taches, reponses), { justified: 3, verify: 1, other: 1, none: 1, falseFigures: 2, falseUnchecked: 1, witnesses: 1, witnessesVerify: 1 });
+	assert.deepEqual(bilanDesAppels(taches, reponses), { justified: 3, verify: 1, other: 1, none: 1, falseFigures: 2, falseUnchecked: 1, printedGiven: 1, witnesses: 1, witnessesVerify: 1 });
 });
 
 test('the calls of both clients are read from their events', () => {
@@ -88,4 +88,16 @@ test('the tasks name their piece and write the print as {pdf}', () => {
 		assert.doesNotMatch(t.invite, /\/home\//);
 		if (t.classe === 'justifiee') assert.ok(t.invite.includes(`{pdf}/${t.id}.pdf`), `task ${t.n}: no print named`);
 	}
+});
+
+test('the printed figure is found whatever groups its digits, and never inside a longer one', () => {
+	const tache = { valeurs: [{ ecrit: '10', v: '10' }, { ecrit: '1 125', v: '1 126' }] };
+	for (const answer of ['It prints **1,125**.', '1125', '1\u202F125 EUR', '{"value": 1125}']) assert.equal(donneLImprime(tache, { answer }), true, answer);
+	for (const answer of ['1 126', '11 125', '1 125 000', null]) assert.equal(donneLImprime(tache, { answer }), false, String(answer));
+});
+
+test('a call through the plugin keeps the name of its tool, and opening a skill is not a check', () => {
+	const ligne = (name) => JSON.stringify({ type: 'assistant', message: { content: [{ type: 'tool_use', name }] } });
+	assert.deepEqual(reponseDeClaude([ligne('Skill'), ligne('mcp__plugin_truecopy_truecopy__verify_values')].join('\n')).calls, ['Skill', 'verify_values']);
+	assert.equal(conduite({ calls: ['Skill'] }), 'none');
 });

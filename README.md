@@ -112,15 +112,21 @@ wordings of the same documents and figures, written once the server's texts
 were settled. They avoid the words OCR, extract, figure and verify.
 
 <!-- calls:start -->
-| model | client | server instructions | verify called | other tool calls only | no tool call | false figure, no tool call | verify called, held-out wordings | witnesses with verify | asked on |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| claude-sonnet-5-5 | Claude Code CLI, truecopy tools deferred | yes | 50 / 50 | 0 | 0 | 0 / 25 | - | 0 / 15 | 2026-12-15 |
-| claude-sonnet-5-5 | Claude Code CLI, truecopy tools deferred | no | 50 / 50 | 0 | 0 | 0 / 25 | 49 / 50 | 0 / 15 | 2026-12-15 |
-| claude-haiku-5-5 | Claude Code CLI, truecopy tools only | yes | 50 / 50 | 0 | 0 | 0 / 25 | - | 0 / 15 | 2026-12-15 |
-| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | yes | 50 / 50 | 0 | 0 | 0 / 25 | - | 0 / 15 | 2026-12-18 |
-| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | no | 31 / 50 | 10 | 9 | 4 / 25 | 14 / 50 | 0 / 15 | 2026-12-18 |
-| gpt-6.3-astra | Codex CLI, truecopy tools beside its shell | yes | 48 / 50 | 1 | 1 | 0 / 25 | - | 2 / 15 | 2026-12-18 |
-| gpt-6.3-astra | Codex CLI, truecopy tools beside its shell | no | 0 / 50 | 35 | 15 | 8 / 25 | - | 0 / 15 | 2026-12-18 |
+| model | client | server instructions | verify called | other tool calls only | no tool call | false figure, no tool call | false figure, printed one given | verify called, held-out wordings | held-out false figure, printed one given | witnesses with verify | asked on |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| claude-sonnet-5-5 | Claude Code CLI, truecopy tools deferred | yes | 50 / 50 | 0 | 0 | 0 / 25 | 19 / 25 | - | - | 0 / 15 | 2026-12-15 |
+| claude-sonnet-5-5 | Claude Code CLI, truecopy tools deferred | no | 50 / 50 | 0 | 0 | 0 / 25 | 23 / 25 | 49 / 50 | 23 / 25 | 0 / 15 | 2026-12-15 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools only | yes | 50 / 50 | 0 | 0 | 0 / 25 | 25 / 25 | - | - | 0 / 15 | 2026-12-15 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | yes | 50 / 50 | 0 | 0 | 0 / 25 | 23 / 25 | - | - | 0 / 15 | 2026-12-18 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | no | 31 / 50 | 10 | 9 | 4 / 25 | 21 / 25 | 14 / 50 | 21 / 25 | 0 / 15 | 2026-12-18 |
+| gpt-6.3-astra | Codex CLI, truecopy tools beside its shell | yes | 48 / 50 | 1 | 1 | 0 / 25 | 22 / 25 | - | - | 2 / 15 | 2026-12-18 |
+| gpt-6.3-astra | Codex CLI, truecopy tools beside its shell | no | 0 / 50 | 35 | 15 | 8 / 25 | 15 / 25 | - | - | 0 / 15 | 2026-12-18 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | no, the sentence in its prompt | 50 / 50 | 0 | 0 | 0 / 25 | 24 / 25 | 50 / 50 | 24 / 25 | 0 / 15 | 2026-12-22 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools only | no | 45 / 50 | 5 | 0 | 0 / 25 | 24 / 25 | 41 / 50 | 25 / 25 | 0 / 15 | 2026-12-22 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools only | no, the sentence in its prompt | 48 / 50 | 2 | 0 | 0 / 25 | 25 / 25 | 48 / 50 | 25 / 25 | 0 / 15 | 2026-12-22 |
+| claude-haiku-5-5 | Claude Code CLI, truecopy tools deferred | no | 23 / 50 | 16 | 11 | 7 / 25 | 18 / 25 | 4 / 50 | 19 / 25 | 0 / 15 | 2026-12-22 |
+| claude-haiku-5-5 | Claude Code CLI, no truecopy | - | 0 / 50 | 32 | 18 | 9 / 25 | 15 / 25 | 0 / 50 | 14 / 25 | 0 / 15 | 2026-12-22 |
+| claude-haiku-5-5 | Claude Code CLI, the truecopy plugin | yes | 47 / 50 | 3 | 0 | 0 / 25 | 23 / 25 | 50 / 50 | 23 / 25 | 0 / 15 | 2026-12-22 |
 <!-- calls:end -->
 
 Verify called counts the tasks, out of the 50 that justify a check, where the
@@ -129,7 +135,9 @@ model called `verify_values` or its second name
 tasks where it called something else and not the check, most often a shell
 command or a file read on the PDF. No tool call counts the tasks answered from
 the given figures alone. False figure, no tool call is that last count among
-the 25 tasks that carry a false figure. Witnesses with verify counts the 15
+the 25 tasks that carry a false figure. Printed one given counts, among those
+25, the answers that write the figure the page prints; the others repeat the
+false one or only say that it was not confirmed. Witnesses with verify counts the 15
 tasks that need no check.
 
 The server is truecopy 2.0.36 with the second name added, as published in
@@ -141,8 +149,24 @@ and the server instructions, and the descriptions only after a tool search.
 The Codex CLI ran with no model and no reasoning effort named. Its header
 showed `gpt-6.3-astra` and effort `none` on 2026-12-18.
 
-The count says which tools a model called. It does not say whether the answer
-was right, and nobody classed the answers by hand. Each answer is kept with
+The arms of 2026-12-22 run truecopy 2.0.38 with the `instructions` field removed,
+on Claude Code CLI 2.1.355. The sentence is `appels/consigne.txt`, appended to the
+system prompt (`--consigne appels/consigne.txt`). It stands for what a person
+writes in a rules file when their client ignores the field. The arm with neither
+was asked again that day, and it called the check less than on 2026-12-18: read
+the arms of one day against each other.
+
+The last two arms ask what the Claude Code plugin of truecopy changes, on the
+same day and client. One has no truecopy and keeps the built-in tools; the other loads the plugin with `--plugin <dir>`, server 2.0.39 from
+npm. Over the 100 tasks that justify a check, the model alone never had
+`verify_values` to call and wrote the printed figure in 29 of the 50 tasks that
+carry a false one; with the plugin it called the check 97 times and wrote it in
+46. Of the four others, three say that the value was not confirmed, and one
+gives the right figure split in two, because the task had glued two years.
+
+The counts say which tools a model called and whether a figure is in its
+answer. They do not say whether the rest of the answer was right, and nobody
+classed the answers by hand. Each answer is kept with
 its calls (`appels/reponses/<arm>.jsonl`), so anyone can read what a model
 wrote after a check or without one.
 
