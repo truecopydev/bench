@@ -5,5 +5,11 @@
 	{ "bras": "claude-haiku-instructions", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "yes" },
 	{ "bras": "claude-haiku-names-only", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "no" },
 	{ "bras": "gpt-6.3-astra-instructions", "client": "Codex CLI, truecopy tools beside its shell", "instructions": "yes" },
-	{ "bras": "gpt-6.3-astra-no-instructions", "client": "Codex CLI, truecopy tools beside its shell", "instructions": "no" }
+	{ "bras": "gpt-6.3-astra-no-instructions", "client": "Codex CLI, truecopy tools beside its shell", "instructions": "no" },
+	{ "bras": "claude-haiku-sentence", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "no, the sentence in its prompt" },
+	{ "bras": "claude-haiku-direct-none", "client": "Claude Code CLI, truecopy tools only", "instructions": "no" },
+	{ "bras": "claude-haiku-direct-sentence", "client": "Claude Code CLI, truecopy tools only", "instructions": "no, the sentence in its prompt" },
+	{ "bras": "claude-haiku-names-only-2", "client": "Claude Code CLI, truecopy tools deferred", "instructions": "no" },
+	{ "bras": "claude-haiku-alone", "client": "Claude Code CLI, no truecopy", "instructions": "-" },
+	{ "bras": "claude-haiku-plugin", "client": "Claude Code CLI, the truecopy plugin", "instructions": "yes" }
 ]

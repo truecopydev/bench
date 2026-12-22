@@ -12,10 +12,13 @@
  *    other is asked through the Claude Code CLI, where the truecopy tools sit
  *    behind the tool search with Read, Glob and Grep (`--direct`: the truecopy
  *    tools alone, their descriptions read). The server is the one `--serveur`
- *    names: a build with or without its instructions makes the two arms.
+ *    names: a build with or without its instructions makes the two arms. With
+ *    `--plugin <dir>` the Claude Code plugin of that directory brings the server;
+ *    with `--seul` there is no truecopy at all.
  * 3. Appends the calls and the answer to `appels/reponses/<arm>.jsonl`, the
  *    path of the prints written `{pdf}` and the empty working directory
  *    `{cwd}`. An answer kept is never asked again.
+ *    `--consigne file` appends its text to the system prompt of the model.
  *    `--neuves` adds the held-out wordings, `--limite 5` asks a part.
  * 4. `--resume` rewrites the table of the README from the answers kept.
  */
@@ -53,12 +56,15 @@ if (process.argv.includes('--resume')) {
 const BRAS = opt('bras');
 const MODELE = opt('modele');
 const SERVEUR = opt('serveur') && resolve(opt('serveur'));
-if (!BRAS || !MODELE || !SERVEUR) throw new Error('--bras, --modele and --serveur are required');
+const PLUGIN = opt('plugin') && resolve(opt('plugin'));
+const SEUL = process.argv.includes('--seul');
+if (!BRAS || !MODELE || !(SERVEUR || PLUGIN || SEUL)) throw new Error('--bras, --modele and one of --serveur, --plugin, --seul are required');
 const CHROME = opt('chrome', process.env.CHROME ?? 'chromium');
 const CLAUDE = opt('claude', process.env.CLAUDE ?? 'claude');
 const CODEX = opt('codex', process.env.CODEX ?? 'codex');
 const PARALLELES = Number(opt('paralleles', '4'));
 const DIRECT = process.argv.includes('--direct');
+const CONSIGNE = opt('consigne') && readFileSync(opt('consigne'), 'utf8').trim();
 const CACHE = join(opt('cache', join(RACINE, 'cache')), 'appels');
 const PDF = join(CACHE, 'pdf');
 const VIDE = join(CACHE, 'vide');
@@ -91,9 +97,11 @@ async function demander(invite) {
 		return reponseDeCodex(await cli(CODEX, args), MODELE);
 	}
 	const config = join(CACHE, `mcp-${BRAS}.json`);
-	writeFileSync(config, JSON.stringify({ mcpServers: { truecopy: { command: 'node', args: [SERVEUR] } } }));
-	const outils = DIRECT ? ['--tools', '', '--allowedTools', 'mcp__truecopy__*'] : ['--allowedTools', 'mcp__truecopy__*,Read,Glob,Grep'];
-	return reponseDeClaude(await cli(CLAUDE, ['-p', invite, '--model', MODELE, '--mcp-config', config, '--strict-mcp-config', ...outils, '--setting-sources', '', '--no-session-persistence', '--output-format', 'stream-json', '--verbose']));
+	writeFileSync(config, JSON.stringify({ mcpServers: SERVEUR ? { truecopy: { command: 'node', args: [SERVEUR] } } : {} }));
+	const outils = DIRECT ? ['--tools', '', '--allowedTools', 'mcp__truecopy__*'] : ['--allowedTools', 'mcp__truecopy__*,mcp__plugin_truecopy_truecopy__*,Skill,Read,Glob,Grep'];
+	// The strict flag would silence the server a plugin brings; with no settings source and no other server, it changes nothing else.
+	const serveurs = PLUGIN ? ['--plugin-dir', PLUGIN] : ['--mcp-config', config, '--strict-mcp-config'];
+	return reponseDeClaude(await cli(CLAUDE, ['-p', invite, '--model', MODELE, ...serveurs, ...(CONSIGNE ? ['--append-system-prompt', CONSIGNE] : []), ...outils, '--setting-sources', '', '--no-session-persistence', '--output-format', 'stream-json', '--verbose']));
 }
 
 const faites = new Set(reponsesDe(BRAS).map((r) => r.n));
